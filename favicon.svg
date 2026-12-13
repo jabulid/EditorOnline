@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="增强在线编辑器图标">
+  <defs>
+    <linearGradient id="ftBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3CB37A"/>
+      <stop offset="1" stop-color="#247D51"/>
+    </linearGradient>
+  </defs>
+  <!-- 森林绿圆角底板 -->
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#ftBg)"/>
+  <!-- 白色文档页 -->
+  <rect x="15" y="11" width="34" height="43" rx="4" fill="#FFFFFF"/>
+  <!-- 标题：深绿粗线 -->
+  <rect x="21" y="19" width="17" height="3.4" rx="1.7" fill="#2F9E67"/>
+  <!-- 正文：浅绿细线 -->
+  <rect x="21" y="26" width="22" height="2.4" rx="1.2" fill="#9CCBB4"/>
+  <rect x="21" y="31" width="22" height="2.4" rx="1.2" fill="#9CCBB4"/>
+  <rect x="21" y="36" width="15" height="2.4" rx="1.2" fill="#9CCBB4"/>
+  <!-- 图片块：淡绿底 + 太阳 + 山峰 -->
+  <rect x="21" y="42" width="22" height="8" rx="2" fill="#E8F5EE"/>
+  <circle cx="27" cy="45" r="1.8" fill="#247D51"/>
+  <path d="M22.5 49.5 L27.5 44.5 L31 47.5 L34.5 45 L41.5 49.5 L41.5 50 L22.5 50 Z" fill="#2F9E67"/>
+</svg>
