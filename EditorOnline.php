@@ -109,7 +109,7 @@ $jsConfig = json_encode(array('default' => $defaultKey, 'templates' => $template
             <span>纯文本输入</span>
             <span class="hint">空行分段 · 支持 - 列表 / &gt; 引用 / ![图注](链接)</span>
         </div>
-        <textarea id="source" spellcheck="false" placeholder="在这里粘贴 OneNote 里写好的纯文本……"></textarea>
+        <textarea id="source" spellcheck="false" placeholder="在这里粘贴任意纯文本……"></textarea>
     </section>
     <div id="splitter" class="splitter" title="拖动调整左右页面占比"></div>
     <section class="panel">
